@@ -1,7 +1,7 @@
 # Hello world 
 This is my home page! My name is Sage Ekanayake and I am a student at [cal state fullerton](http://fullerton.edu/) and my major is Mechanical Engineering.
 ## computer science projects
-My Github page is https://github.com/SageEkanayake/SageEkanayake.github.io.
+My Gith-Hub page is https://github.com/SageEkanayake/SageEkanayake.github.io.
 ## CPSC 120
 # Lab 8 
 part 2 of lab was particularly interesting to me because kit allowed me to see the creative potential of programming through the use of nested loops. there is something that was so interesting about the uniqueness of writing a few lines of code and seeing a structured geometric shape appear in the terminal.
